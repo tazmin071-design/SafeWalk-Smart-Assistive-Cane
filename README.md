@@ -57,10 +57,8 @@ flowchart TD
 | Ultrasonic Sensor | HC-SR04 |
 | Bluetooth Module | HC-05 |
 | Buzzer | 5V |
-| Transistor | 2N2222 NPN |
-| Resistors | 1kΩ, 2kΩ, 10kΩ |
+| Resistors | 1kΩ, 2kΩ,  |
 | Capacitors | 100nF, 100µF |
-| Diode | 1N5819 |
 | Breadboard | 830 Points |
 | Battery | 9V |
 | Emergency Button | Push Button |
