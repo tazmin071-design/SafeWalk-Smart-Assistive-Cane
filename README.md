@@ -113,4 +113,41 @@ Experience the intelligent features of SafeWalk through its dedicated Android ap
 
 **Platform:** Android
 
+
+---
+
+## 📸 Real Hardware Prototype
+
+<div align="center">
+
+<img src="./SafeWalk-Real-Prototype.jpg" width="100%" alt="SafeWalk Hardware Prototype">
+
+**Independently Designed, Developed & Built**
+
+</div>
+
+---
+
+## 📱 Mobile Application Showcase
+
+<div align="center">
+
+<img src="./SafeWalk-App-Screenshots.png" width="100%" alt="SafeWalk Mobile Application">
+
+**Smart Control • Live Monitoring • Emergency Assistance**
+
+</div>
+
+- Bluetooth Low Energy connectivity
+- Remote buzzer ON/OFF control
+- Adjustable detection range: 30, 60, 100 and 150 cm
+- Slow, Normal and Fast beep modes
+- Real-time distance monitoring
+- Live GPS and Google Maps integration
+- Emergency SOS and automatic SMS options
+
+*Screenshots show the application in disconnected/test mode.*
+
+---
+
 </div>
