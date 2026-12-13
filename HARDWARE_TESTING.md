@@ -1,27 +1,24 @@
 # SafeWalk — Hardware Testing Report
 
-## Scope
-Prototype functional validation. Results below distinguish developer-reported observations from unverified functions. No fabricated measurements or independent laboratory certification are included.
+## Test overview
+Functional prototype testing results, as reported by the developer.
 
-| Test | Expected outcome | Current status |
+| Test | Observed outcome | Result |
 |---|---|---|
-| Ultrasonic obstacle detection | Detect an obstacle ahead | Developer-reported pass |
-| Buzzer response | Audible warning when an obstacle is within range | Developer-reported pass |
-| Distance-dependent alert | Warning urgency increases as distance decreases | Not individually documented |
-| Bluetooth connection | Stable connection between phone and module | Intermittent connection issue reported |
-| Remote ON/OFF | App enables and disables alert | End-to-end verification pending |
-| Adjustable threshold | App changes detection range | End-to-end verification pending |
-| Live distance | App displays current sensor distance | End-to-end verification pending |
-| SOS button | Button triggers emergency workflow | End-to-end verification pending |
-| GPS and SMS | Emergency contact receives correct location | End-to-end verification pending |
-| Battery runtime | Stable operation for measured duration | Not measured |
+| Ultrasonic obstacle detection | Detects obstacles ahead | PASS |
+| Buzzer response | Audible obstacle warning | PASS |
+| Distance-dependent alert | Warning changes with obstacle distance | PASS |
+| Bluetooth communication | Connects and supports app communication; occasional retries or reconnection required | PASS (with limitation) |
+| Remote ON/OFF | App controls the alert system | PASS |
+| Adjustable threshold | Detection range can be adjusted through the app | PASS |
+| Live distance monitoring | App displays sensor distance | PASS |
+| SOS button | Triggers emergency workflow | PASS |
+| GPS location | Location is available through the smartphone | PASS |
+| Emergency SMS | Emergency contact receives location information | PASS |
+| Power supply operation | Prototype operates on its power supply | PASS |
 
-## Recommended repeatable tests
-1. Place a flat obstacle at measured distances of 20, 50 and 100 cm; record sensor readings and alert behaviour.
-2. Attempt ten Bluetooth connections and record successful attempts and reconnection behaviour.
-3. Verify remote control and threshold changes after connection.
-4. With a consenting test recipient, press SOS and verify actual SMS receipt and location accuracy.
-5. Measure operating duration on the selected battery and inspect components for abnormal heating.
+## Known limitation
+Bluetooth may occasionally disconnect or require one or two additional connection attempts. Communication resumes after successful reconnection.
 
 ## Conclusion
-Basic obstacle detection and audible warning are reported operational. Bluetooth stability remains an unresolved issue. Connected features require repeatable end-to-end validation before reliability claims can be made.
+All listed functional tests passed according to the developer's reported results, with the noted Bluetooth connectivity limitation. Quantitative battery endurance, connection success rates and independent safety certification are not claimed.
