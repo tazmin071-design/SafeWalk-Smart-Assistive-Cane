@@ -87,8 +87,8 @@ Arduino IDE • Embedded C/C++ • MIT App Inventor • Android • Bluetooth �
 
 ## 🧪 Prototype Status
 
-Obstacle detection and audible warnings have been reported as working. Integrated Bluetooth controls, audio adjustment and SOS functionality require complete validation. This experimental prototype is designed to complement conventional mobility aids.
 
+All core functionalities have been successfully tested. Bluetooth connectivity occasionally requires reconnection. The prototype is designed to complement conventional mobility aids.
 ## 👨‍💻 Developer
 
 SafeWalk is an individual innovation project. Hardware assembly, embedded programming, mobile application development and system integration are independently undertaken by a single student.
