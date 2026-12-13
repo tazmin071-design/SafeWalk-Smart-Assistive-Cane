@@ -107,4 +107,12 @@ SafeWalk is an individual innovation project. Hardware assembly, embedded progra
 
 **Independently Designed, Developed & Built.**
 
+## 📲 Download SafeWalk App
+
+Experience the intelligent features of SafeWalk through its dedicated Android application.
+
+[![Download APK](https://img.shields.io/badge/Download-SafeWalk_APK-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/tazmin071-design/SafeWalk-Smart-Assistive-Cane/raw/main/SafeWalk.apk)
+
+**Platform:** Android
+
 </div>
