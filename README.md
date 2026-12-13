@@ -172,5 +172,5 @@ Experience the intelligent features of SafeWalk through its dedicated Android ap
 
 **Version:** 1.0.0
 
-**Project:** SafeWalk – Smart Assistive Cane
+
 ---
