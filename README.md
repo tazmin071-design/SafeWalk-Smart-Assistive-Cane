@@ -148,6 +148,30 @@ Experience the intelligent features of SafeWalk through its dedicated Android ap
 
 *Screenshots show the application in disconnected/test mode.*
 
----
+## 📚 Technical Documentation
 
-</div>
+| Resource | Description |
+|---|---|
+| [Technical Documentation](TECHNICAL_DOCUMENTATION.md) | System architecture and technical specifications |
+| [Hardware Testing](HARDWARE_TESTING.md) | Testing results and validation status |
+| [Circuit Documentation](CIRCUIT.md) | Hardware connections |
+| [Arduino Source Code](SafeWalk.ino) | Embedded firmware |
+| [MIT App Inventor Source](SafeWalk-App-Source.aia) | Editable application source |
+| [Download Android App](SafeWalk.apk) | Android application |
+| [App Screenshots](SafeWalk-App-Screenshots.png) | Application interface |
+| [Hardware Prototype](SafeWalk-Real-Prototype.jpg) | Physical prototype |
+
+## ⚠️ Known Limitations
+
+- Bluetooth connectivity requires further optimization.
+- End-to-end emergency communication requires further validation.
+- The prototype is not a certified mobility safety device.
+
+## 🚀 Project Status
+
+**Development Stage:** Functional Prototype
+
+**Version:** 1.0.0
+
+**Project:** SafeWalk – Smart Assistive Cane
+---
