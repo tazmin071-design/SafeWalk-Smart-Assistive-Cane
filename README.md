@@ -164,7 +164,6 @@ Experience the intelligent features of SafeWalk through its dedicated Android ap
 ## ⚠️ Known Limitations
 
 - Bluetooth connectivity requires further optimization.
-- End-to-end emergency communication requires further validation.
 - The prototype is not a certified mobility safety device.
 
 ## 🚀 Project Status
