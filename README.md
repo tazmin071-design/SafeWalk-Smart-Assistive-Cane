@@ -99,7 +99,8 @@ Institution: American International University-Bangladesh (AIUB)
 
 Project Showcase: National Project Showcase Competition 2027
 
-SafeWalk is an individual innovation project. Hardware assembly, embedded programming, mobile application development and system integration are independently undertaken by a single student.
+
+SafeWalk is an individual innovation project, independently designed and developed, encompassing hardware assembly, embedded programming, mobile application development and system integration.
 ---
 
 <div align="center">
