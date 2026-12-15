@@ -91,12 +91,15 @@ Arduino IDE • Embedded C/C++ • MIT App Inventor • Android • Bluetooth �
 All core functionalities have been successfully tested. Bluetooth connectivity occasionally requires reconnection. The prototype is designed to complement conventional mobility aids.
 ## 👨‍💻 Developer
 
+👨‍💻 Developer
+
+Developed by: Md.Tazmin Khalid
+
+Institution: American International University-Bangladesh (AIUB)
+
+Project Showcase: National Project Showcase Competition 2027
+
 SafeWalk is an individual innovation project. Hardware assembly, embedded programming, mobile application development and system integration are independently undertaken by a single student.
-
-**Institution:** American International University-Bangladesh (AIUB)
-
-**Project Showcase:** National Project Showcase Competition 2027
-
 ---
 
 <div align="center">
