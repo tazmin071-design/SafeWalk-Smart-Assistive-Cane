@@ -91,11 +91,15 @@ Arduino IDE • Embedded C/C++ • MIT App Inventor • Android • Bluetooth �
 All core functionalities have been successfully tested. Bluetooth connectivity occasionally requires reconnection. The prototype is designed to complement conventional mobility aids.
 ## 👨‍💻 Developer
 
+
+
 👨‍💻 Developer
 
 Developed by: Md.Tazmin Khalid
 
 Institution: American International University-Bangladesh (AIUB)
+
+Course: Introduction to Electrical Circuits Lab (IEC Lab)
 
 Project Showcase: National Project Showcase Competition 2027
 
